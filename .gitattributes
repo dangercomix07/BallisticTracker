@@ -1,0 +1,5 @@
+# prevents git from trying to interpret as text data
+# no diffs but easier merge with no corruption like line-ending styles
+*.slx binary
+*.mdl binary
+*.sldd binary
